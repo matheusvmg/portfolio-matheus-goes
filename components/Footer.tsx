@@ -41,11 +41,11 @@ const Footer: React.FC = () => {
         <div className="mb-12 md:mb-24">
           <a
             className="text-xl md:text-4xl font-light hover:text-spring-green transition-colors underline decoration-spring-green/30 underline-offset-[12px] decoration-2 break-all sm:break-normal"
-            href="mailto:matheusvmg@gmail.com"
+            href="mailto:goes.software.dev@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            matheusvmg@gmail.com
+            goes.software.dev@gmail.com
           </a>
         </div>
 

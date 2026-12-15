@@ -52,7 +52,29 @@ export const ptBR: TranslationContent = {
   },
   experienceData: [
     {
-      year: 'Mar 2025 — Atual',
+      year: 'Ago 2026 — Atual',
+      role: 'Engenheiro de Software Sênior',
+      company: 'UltraCon Consultoria - Claro S.A.',
+      location: 'São Paulo, Brazil · Remote',
+      description:
+        'Atuação na plataforma Minha Claro, da Claro S.A.',
+      bulletPoints: [
+        'Desenvolvimento fullstack com Node.js, TypeScript, React e GraphQL, com responsabilidade ponta a ponta pelas funcionalidades',
+        'Migração de serviços e funcionalidades legados para uma arquitetura unificada, reduzindo duplicação e custo de manutenção',
+        'Backend construído sobre microsserviços por domínio, integrados por GraphQL federado',
+        'Evolução da camada de API federada, consolidando dados de vários serviços em um único contrato para os times de frontend',
+      ],
+      skills: [
+        'Node.js',
+        'TypeScript',
+        'React.js',
+        'GraphQL',
+        'Microservices',
+        'Federated GraphQL',
+      ],
+    },
+    {
+      year: 'Mar 2025 — Jul 2026',
       role: 'Engenheiro de Software Sênior',
       company: 'Accurate Software - GM Financial',
       location: 'São Paulo, Brazil · Remote',
@@ -159,8 +181,24 @@ export const ptBR: TranslationContent = {
   ],
   projectData: [
     {
+      title: 'RelatoEDU AI',
+      category: 'Micro SaaS · IA',
+      description: 'Assistente de IA que transforma observações de professores da Educação Infantil em relatórios pedagógicos alinhados à BNCC.',
+    },
+    {
+      title: 'Recibify',
+      category: 'App iOS',
+      description: 'Transforma comprovantes (Pix, boleto, cartão, nota fiscal) em controle de gastos, com leitura 100% no aparelho.',
+    },
+    {
+      title: 'Ninar',
+      category: 'App iOS',
+      description: 'Registra a rotina do bebê por voz ou toque em até 3 segundos, com resumos por IA no aparelho e privacidade total.',
+    },
+    {
       title: 'Mondrian iOS Design System',
       category: 'Design System',
+      description: '',
     },
   ],
   certificationData: [

@@ -110,6 +110,30 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "relatoedu",
+    title: "RelatoEDU AI",
+    category: "Micro SaaS",
+    imageUrl: "/relatoedu.png",
+    colorClass: "hover:bg-spring-green",
+    link: "https://relatoedu.com.br",
+  },
+  {
+    id: "recibify",
+    title: "Recibify",
+    category: "iOS App",
+    imageUrl: "/recibify.png",
+    colorClass: "hover:bg-spring-green",
+    link: "https://recibify.goesoftware.com.br",
+  },
+  {
+    id: "ninar",
+    title: "Ninar",
+    category: "iOS App",
+    imageUrl: "/ninar.png",
+    colorClass: "hover:bg-spring-green",
+    link: "https://ninar.goesoftware.com.br",
+  },
+  {
     id: "1",
     title: "Mondrian iOS Design System",
     category: "Design System",

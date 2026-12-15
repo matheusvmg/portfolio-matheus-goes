@@ -21,9 +21,12 @@ const Portfolio: React.FC = () => {
           {PROJECTS.map((project, idx) => {
             const translatedProject = t.projectData[idx];
             return (
-              <div
+              <a
                 key={project.id}
-                className={`group p-6 rounded-2xl border border-charcoal/5 transition-all duration-500 cursor-pointer ${project.colorClass}`}
+                href={project.link}
+                target={project.link ? "_blank" : undefined}
+                rel="noopener noreferrer"
+                className={`group block p-6 rounded-2xl border border-charcoal/5 transition-all duration-500 ${project.link ? "cursor-pointer" : "cursor-default"} ${project.colorClass}`}
               >
                 <div className="aspect-square rounded-xl overflow-hidden mb-8 shadow-sm group-hover:shadow-xl transition-shadow duration-500">
                   <img
@@ -35,11 +38,16 @@ const Portfolio: React.FC = () => {
                 <h3 className="text-xl font-bold mb-1 text-charcoal group-hover:text-eggplant transition-colors">
                   {translatedProject.title}
                 </h3>
-                <p className="text-[10px] text-charcoal/40 font-bold mb-6 uppercase tracking-[0.2em]">
+                <p className="text-[10px] text-charcoal/40 font-bold mb-4 uppercase tracking-[0.2em]">
                   {translatedProject.category}
                 </p>
+                {translatedProject.description && (
+                  <p className="text-sm text-charcoal/60 leading-relaxed mb-6">
+                    {translatedProject.description}
+                  </p>
+                )}
                 <div className="h-[2px] bg-charcoal/10 w-full group-hover:bg-eggplant transition-all duration-500 origin-left scale-x-100"></div>
-              </div>
+              </a>
             );
           })}
         </div>

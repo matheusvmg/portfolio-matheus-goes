@@ -52,7 +52,29 @@ export const en: TranslationContent = {
   },
   experienceData: [
     {
-      year: 'Mar 2025 — Present',
+      year: 'Aug 2026 — Present',
+      role: 'Senior Software Engineer',
+      company: 'UltraCon Consultoria - Claro S.A.',
+      location: 'São Paulo, Brazil · Remote',
+      description:
+        'Working on the Minha Claro platform for Claro S.A.',
+      bulletPoints: [
+        'Fullstack development with Node.js, TypeScript, React and GraphQL, owning features end to end',
+        'Migration of legacy services and features into a unified architecture, reducing duplication and maintenance cost',
+        'Backend built on domain-specific microservices, integrated through federated GraphQL',
+        'Evolution of the federated API layer, consolidating data from multiple services into a single contract for frontend teams',
+      ],
+      skills: [
+        'Node.js',
+        'TypeScript',
+        'React.js',
+        'GraphQL',
+        'Microservices',
+        'Federated GraphQL',
+      ],
+    },
+    {
+      year: 'Mar 2025 — Jul 2026',
       role: 'Senior Software Engineer',
       company: 'Accurate Software - GM Financial',
       location: 'São Paulo, Brazil · Remote',
@@ -159,8 +181,24 @@ export const en: TranslationContent = {
   ],
   projectData: [
     {
+      title: 'RelatoEDU AI',
+      category: 'Micro SaaS · AI',
+      description: 'AI assistant that turns early-childhood teachers\' observations into BNCC-aligned pedagogical reports.',
+    },
+    {
+      title: 'Recibify',
+      category: 'iOS App',
+      description: 'Turns receipts (Pix, boleto, card, invoices) into expense tracking, with fully on-device reading.',
+    },
+    {
+      title: 'Ninar',
+      category: 'iOS App',
+      description: 'Logs a baby\'s routine by voice or tap in under 3 seconds, with on-device AI summaries and full privacy.',
+    },
+    {
       title: 'Mondrian iOS Design System',
       category: 'Design System',
+      description: '',
     },
   ],
   certificationData: [

@@ -73,6 +73,7 @@ export interface TranslationContent {
   projectData: {
     title: string;
     category: string;
+    description?: string;
   }[];
   certificationData: {
     title: string;
